@@ -38,3 +38,27 @@
     - dominiquini@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: deletor
+  binname: deletor
+  visiblename: deletor
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: Manage and delete files efficiently with an interactive TUI and scriptable CLI.
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: deletor-bin
+  binname: deletor-bin
+  visiblename: deletor-bin
+  version: 2.0.0
+  origversion: 2.0.0-1
+  status: newest
+  summary: Manage and delete files efficiently with an interactive TUI and scriptable CLI
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
